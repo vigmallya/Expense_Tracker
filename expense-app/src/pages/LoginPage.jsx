@@ -142,6 +142,33 @@ export default function LoginPage() {
           </button>
         </form>
 
+        {/* Demo account for visitors */}
+        <div style={{
+          marginTop: '1.5rem', padding: '14px',
+          backgroundColor: '#f8fafc', border: '1px dashed #cbd5e1',
+          borderRadius: '10px', textAlign: 'center',
+        }}>
+          <p style={{ fontSize: '13px', fontWeight: '600', marginBottom: '6px' }}>
+            👋 Just exploring?
+          </p>
+          <p style={{ fontSize: '12px', color: '#64748b', lineHeight: 1.6 }}>
+            Email: tryme@trackmyxpense.com<br />
+            Password: Tryme@100
+          </p>
+          <button
+            type="button"
+            onClick={() => { setEmail('tryme@trackmyxpense.com'); setPassword('Tryme@100') }}
+            style={{
+              marginTop: '10px', padding: '6px 14px',
+              backgroundColor: '#0f172a', color: 'white',
+              border: 'none', borderRadius: '99px',
+              fontSize: '12px', cursor: 'pointer',
+            }}
+          >
+            Fill demo login
+          </button>
+        </div>
+
         <p style={{ margin: '1.5rem 0 0', textAlign: 'center', fontSize: '13px', color: '#64748b' }}>
           {isSignUp ? 'Already have an account?' : "Don't have an account?"}
           {' '}

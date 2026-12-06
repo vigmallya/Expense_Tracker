@@ -323,7 +323,8 @@ export default function ProfilePage() {
         </div>
 
         {/* ── Change password ── */}
-        <div style={{
+        {user.email !== 'tryme@trackmyxpense.com' && (
+      <div style={{
           padding: '16px', backgroundColor: 'white',
           borderRadius: '12px', border: '1px solid #f1f5f9',
           marginBottom: '1.5rem',
@@ -427,6 +428,9 @@ export default function ProfilePage() {
             </p>
           )}
         </div>
+        )}
+
+        
 
         {/* ── Sign out ── */}
         <button
